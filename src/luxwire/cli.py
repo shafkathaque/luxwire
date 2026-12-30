@@ -1,4 +1,4 @@
-"""Command-line interface: `classwire compare`, `classwire schedule`, `classwire draw`."""
+"""Command-line interface: `luxwire compare`, `luxwire schedule`, `luxwire draw`."""
 
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ def schedule(floor: FloorResult) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="classwire", description=__doc__)
+    parser = argparse.ArgumentParser(prog="luxwire", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     for name, text in (("compare", "compare every design in the case"),
                        ("schedule", "print breakers, cables and phases for one design"),

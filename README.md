@@ -1,4 +1,4 @@
-# Classroom Electrical Service Design
+# LuxWire: Classroom Electrical Service Design
 
 A Python tool that designs the lighting, fan and socket layout of a classroom floor, sizes the breakers and cables, and compares design options by energy use **and** by whether the rooms are still bright enough.
 
@@ -21,9 +21,9 @@ Requires Python 3.11 or newer.
 
 ```bash
 pip install -e ".[dev]"
-classwire compare cases/default.toml
-classwire schedule cases/default.toml --design "Zoned"
-classwire draw cases/default.toml --out output
+luxwire compare cases/default.toml
+luxwire schedule cases/default.toml --design "Zoned"
+luxwire draw cases/default.toml --out output
 pytest
 ```
 
@@ -67,11 +67,11 @@ Four rooms, 300 lux target:
 ## Project layout
 
 ```
-src/classwire/lighting.py   lumen method, lamp and fan positions
-src/classwire/circuits.py   breakers, cables, phase balance
-src/classwire/design.py     case files, evaluation of a design
-src/classwire/drawing.py    plans and charts
-src/classwire/cli.py        command-line interface
+src/luxwire/lighting.py   lumen method, lamp and fan positions
+src/luxwire/circuits.py   breakers, cables, phase balance
+src/luxwire/design.py     case files, evaluation of a design
+src/luxwire/drawing.py    plans and charts
+src/luxwire/cli.py        command-line interface
 cases/default.toml          example floor
 tests/                      hand calculations and layout checks
 ```

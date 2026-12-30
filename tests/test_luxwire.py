@@ -5,12 +5,12 @@ from pathlib import Path
 import ezdxf
 import pytest
 
-from classwire import evaluate, load_case
-from classwire import lighting as lt
-from classwire.circuits import CABLES, balance_phases, size_circuit
-from classwire.cli import main
-from classwire.design import group_on_probability
-from classwire.drawing import save_all
+from luxwire import evaluate, load_case
+from luxwire import lighting as lt
+from luxwire.circuits import CABLES, balance_phases, size_circuit
+from luxwire.cli import main
+from luxwire.design import group_on_probability
+from luxwire.drawing import save_all
 
 CASE_FILE = Path(__file__).parents[1] / "cases" / "default.toml"
 CASE = load_case(CASE_FILE)
